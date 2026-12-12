@@ -10,24 +10,22 @@ Fix **battlefield 6 optimization pc** on Windows 10/11. Built for PC gamers — 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Battlefield 6 Optimization** for Windows.
+> **This is the download page.** Use the link below to get **Battlefield 6 Optimization** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[battlefs.moltora.com](https://battlefs.moltora.com/)** |
-| **Full URL** | `https://battlefs.moltora.com/` |
-| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Direct link** | **[Install](https://osajbnuwkxg.praldexon.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[battlefs.moltora.com](https://battlefs.moltora.com/)** in your browser
+1. Open **[Download](https://osajbnuwkxg.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
----
 
 ## About
 
